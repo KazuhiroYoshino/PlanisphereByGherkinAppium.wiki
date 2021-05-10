@@ -1,0 +1,1 @@
+Appiumでe2eテストをCucumber活用して実装する
